@@ -1,28 +1,32 @@
-# Project State
+# State
 
-## Current Status
-**Active Phase:** Phase 0 — Setup + Git + GitHub
-**Student:** Manasa
-**Started:** 2026-06-27
+## Current Phase
+Phase 0 — Not started yet
 
-## Phase Progress
-| Phase | Status | Completed On |
-|-------|--------|-------------|
-| Phase 0 — Setup + Git + GitHub | ⬜ Not Started | — |
-| Phase 1 — HTML | ⬜ Not Started | — |
-| Phase 2 — CSS | ⬜ Not Started | — |
-| Phase 3 — JavaScript | ⬜ Not Started | — |
-| Phase 4 — React | ⬜ Not Started | — |
-| Phase 5 — Node.js + Express | ⬜ Not Started | — |
-| Phase 6 — PostgreSQL | ⬜ Not Started | — |
-| Phase 7 — Full Stack Project | ⬜ Not Started | — |
+## File Creation Progress (Freebuff Tasks)
+| File | Status |
+|------|--------|
+| 00-SETUP-GIT-GITHUB.md | ⬜ Not Created |
+| 01-HTML.md | ⬜ Not Created |
+| 02-CSS-TAILWIND.md | ⬜ Not Created |
+| 03-JAVASCRIPT.md | ⬜ Not Created |
+| 04-TYPESCRIPT.md | ⬜ Not Created |
+| 05-PYTHON.md | ⬜ Not Created |
+| 06-REACT-NEXTJS.md | ⬜ Not Created |
+| 07-NODEJS-NESTJS.md | ⬜ Not Created |
+| 08-POSTGRESQL-PRISMA.md | ⬜ Not Created |
+| 09-FULLSTACK-PROJECT.md | ⬜ Not Created |
 
-## Files to Create (Freebuff Tasks)
-- [ ] phase-0-setup-git-github.md
-- [ ] phase-1-html.md
-- [ ] phase-2-css.md
-- [ ] phase-3-javascript.md
-- [ ] phase-4-react.md
-- [ ] phase-5-nodejs.md
-- [ ] phase-6-postgresql.md
-- [ ] phase-7-fullstack-project.md
+## Manasa Progress
+| Phase | Started | Completed |
+|-------|---------|-----------|
+| 00 Setup + Git | — | — |
+| 01 HTML | — | — |
+| 02 CSS + Tailwind | — | — |
+| 03 JavaScript | — | — |
+| 04 TypeScript | — | — |
+| 05 Python | — | — |
+| 06 React + Next.js | — | — |
+| 07 Node.js + NestJS | — | — |
+| 08 PostgreSQL + Prisma | — | — |
+| 09 Full Stack Project | — | — |

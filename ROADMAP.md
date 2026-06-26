@@ -1,53 +1,50 @@
-# Manasa — Full Stack Developer Journey 🚀
-**Zero to Full Stack in 6-8 Months**
+# Manasa — Full Stack Developer Journey
+**From Zero to Full Stack in 8 Months**
 
 ---
 
-## What is Full Stack?
+## The Goal
 
-Think of a website like a restaurant.
-
-- **Frontend** = The dining area — what the customer sees
-- **Backend** = The kitchen — where the actual logic happens
-- **Database** = The storage room — where all data is saved
-
-A Full Stack Developer builds all three. That's where you're going.
+By the end of this journey you will be able to build a complete web application — frontend, backend, database — exactly like the Ayurvena hospital project. Every phase teaches one thing at a time. No mixing.
 
 ---
 
-## The Plan
+## Your Path
 
-| Phase | Topic | Duration | Where to Learn |
-|-------|-------|----------|----------------|
-| Phase 0 | Setup + Git + GitHub | 2 weeks | [phase-0-setup-git-github.md](./phase-0-setup-git-github.md) |
-| Phase 1 | HTML | 3 weeks | [phase-1-html.md](./phase-1-html.md) |
-| Phase 2 | CSS | 3 weeks | [phase-2-css.md](./phase-2-css.md) |
-| Phase 3 | JavaScript | 8 weeks | [phase-3-javascript.md](./phase-3-javascript.md) |
-| Phase 4 | React | 6 weeks | [phase-4-react.md](./phase-4-react.md) |
-| Phase 5 | Node.js + Express | 4 weeks | [phase-5-nodejs.md](./phase-5-nodejs.md) |
-| Phase 6 | PostgreSQL | 3 weeks | [phase-6-postgresql.md](./phase-6-postgresql.md) |
-| Phase 7 | Full Stack Project | 3 weeks | [phase-7-project.md](./phase-7-project.md) |
+| # | Phase | File | Duration |
+|---|-------|------|----------|
+| 0 | Setup + Git + GitHub | `00-SETUP-GIT-GITHUB.md` | 1 week |
+| 1 | HTML | `01-HTML.md` | 2 weeks |
+| 2 | CSS + Tailwind | `02-CSS-TAILWIND.md` | 2 weeks |
+| 3 | JavaScript | `03-JAVASCRIPT.md` | 6 weeks |
+| 4 | TypeScript | `04-TYPESCRIPT.md` | 3 weeks |
+| 5 | Python | `05-PYTHON.md` | 3 weeks |
+| 6 | React + Next.js | `06-REACT-NEXTJS.md` | 5 weeks |
+| 7 | Node.js + NestJS | `07-NODEJS-NESTJS.md` | 4 weeks |
+| 8 | PostgreSQL + Prisma | `08-POSTGRESQL-PRISMA.md` | 3 weeks |
+| 9 | Full Stack Project | `09-FULLSTACK-PROJECT.md` | 3 weeks |
 
-**Total → ~32 weeks (~8 months)**
+**Total → 32 weeks → 8 months**
 
 ---
 
-## Golden Rules
+## Rules
 
-1. Code every single day — even 30 minutes counts
-2. Type the code yourself — never copy paste
-3. Push to GitHub after every task — that's your proof of work
-4. Stuck for 30+ minutes → ask Shivaganesh, not AI
-5. Finish FreeCodeCamp exercises before moving to tasks
+1. Finish the FreeCodeCamp exercises before starting tasks
+2. Type every line yourself — never copy paste
+3. Commit and push after every task
+4. Stuck for 30 minutes → ask Shivaganesh
+5. Use freebuff only to understand — not to blindly generate code
+6. Do not move to next phase until you finish all 🔴 tasks
 
 ---
 
 ## Task Labels
 
-- 🔴 MUST DO — Cannot skip
-- 🟡 SHOULD DO — Do it this week
-- 🟢 BONUS — If you finish early
+- 🔴 **MUST DO** — Core. Cannot skip.
+- 🟡 **SHOULD DO** — Important. Do this week.
+- 🟢 **BONUS** — Only if you finish early.
 
 ---
 
-**Start here → [Phase 0](./phase-0-setup-git-github.md)**
+**Start here → `00-SETUP-GIT-GITHUB.md`**
