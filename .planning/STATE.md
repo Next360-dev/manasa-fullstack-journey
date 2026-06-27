@@ -1,7 +1,19 @@
 # State
 
+## Platform Version
+v2.0 — Self-contained teaching files. No external dependencies.
+Updated: 2026-06-27
+
 ## Current Phase
-Phase 0 — Not started yet
+Phase 0 — Not started yet. Files ready to be created by freebuff.
+
+## Platform Upgrades Applied (v2.0)
+- Files now TEACH inline — no "go to FreeCodeCamp first"
+- Gen-Z tone, direct, warm, light humor
+- Every task has: what to build, exact file path, starter skeleton, success condition, freebuff rescue prompt
+- Every phase connects to Mini Ayurvena (the through-line hospital project)
+- "Before you move on" checklist at end of every file
+- FreeCodeCamp moved to optional "go deeper" section only
 
 ## File Creation Progress (Freebuff Tasks)
 | File | Status |
