@@ -170,6 +170,145 @@ This matters because:
 | 7 | NestJS backend — real API that the frontend calls |
 | 8 | PostgreSQL — data saved in a real database |
 | 9 | Deployed live — share the URL |
+| 10 | Authentication — login, signup, roles (admin/doctor/patient) |
+| 11 | Testing — unit tests, integration tests, E2E tests all passing |
+| 12 | Security — rate limiting, XSS/CSRF protection, HTTPS enforced |
+| 13 | Advanced — WebSockets, Docker, CI/CD pipeline, file uploads |
+
+---
+
+### PHASE 10 — `10-AUTHENTICATION.md`
+**Duration:** 3 weeks
+**Goal:** Users can sign up, log in, and get role-based access. Protected routes exist on both frontend and backend.
+
+**What to teach inline:**
+- What authentication is (proving who you are — like showing your ID at airport security)
+- What authorization is (what you're ALLOWED to do — like a boarding pass vs crew badge)
+- Difference between authentication and authorization
+- What JWT is (JSON Web Token — a digitally signed card that proves identity)
+- Access tokens vs refresh tokens (the card vs the ID that gets you a new card)
+- Password hashing with bcrypt (never store plain text passwords)
+- NextAuth.js — the standard auth library for Next.js
+- Login/signup pages with the Mini Ayurvena theme
+- Protected routes — pages that redirect to login if not authenticated
+- Role-based access — admin can delete, doctor can view, patient can book
+- NestJS auth guards — protecting API endpoints
+- Social login with Google/GitHub
+
+**Tasks:**
+Week 1:
+🔴 Install NextAuth.js. Set up the auth provider with credentials (email + password).
+🔴 Create login page at `/login` and signup page at `/signup`.
+🔴 Add auth buttons to the Navbar — show "Login" when logged out, "Logout (email)" when logged in.
+
+Week 2:
+🔴 Add protected routes — `/patients`, `/doctors`, `/appointments` redirect to login if not authenticated.
+🔴 Add roles to the User model in Prisma (ADMIN, DOCTOR, PATIENT).
+🔴 Add NestJS auth module — JWT guard, login endpoint, protected API routes.
+🟡 Add Google sign-in button alongside email/password.
+
+Week 3:
+🔴 Role-based UI — admin sees "Delete Patient" button, doctors see "Add Prescription", patients can only view.
+🔴 Backend role guards — `DELETE /patients/:id` requires admin role.
+🟡 Add "Forgot password" flow.
+🟢 Add session management — "Active sessions" page where you can log out other devices.
+
+---
+
+### PHASE 11 — `11-TESTING.md`
+**Duration:** 3 weeks
+**Goal:** Every service has unit tests. Every component renders correctly. Critical user flows are covered by E2E tests.
+
+**What to teach inline:**
+- Why testing matters: catching bugs before deployment, refactoring with confidence, documenting how code should work
+- The testing pyramid: Unit tests (fast, many) > Integration tests > E2E tests (slow, few)
+- Jest — how to write a test: `describe`, `it`, `expect`, `toBe`, `toEqual`
+- Testing NestJS services — mock the database, test the business logic
+- Testing React components — render a component, check it shows the right data
+- Playwright for E2E — open a browser, log in, book an appointment, verify it worked
+- The 3 stages of every test: Arrange (set up) → Act (do the thing) → Assert (check it worked)
+- Test coverage: 100% is a trap, focus on critical paths
+
+**Tasks:**
+Week 1:
+🔴 Write unit tests for `PatientsService` — test `findAll`, `findOne`, `create`, `update`, `remove`.
+🔴 Test edge cases — what happens when you try to get a non-existent patient?
+🔴 Test validation — what happens when you create a patient without a name?
+
+Week 2:
+🔴 Write snapshot tests for `PatientCard`, `DoctorCard`, `Navbar` components.
+🔴 Test user interactions — click "Book" button, check that the appointment appears.
+🔴 Test the login form — fill in email + password, submit, check redirect.
+
+Week 3:
+🔴 Write an E2E test that: logs in → navigates to patients → searches → books appointment.
+🔴 Add GitHub Actions workflow that runs all tests on every push.
+🟡 Write a test for the appointment conflict checker.
+🟢 Set up test coverage reporting.
+
+---
+
+### PHASE 12 — `12-SECURITY-PRODUCTION.md`
+**Duration:** 2 weeks
+**Goal:** The app follows security best practices. XSS, CSRF, and injection attacks are prevented. Performance is optimized.
+
+**What to teach inline:**
+- OWASP Top 10 simplified — the 10 most common web security risks
+- XSS (Cross-Site Scripting) — never trust user input, sanitize everything
+- CSRF (Cross-Site Request Forgery) — state-changing requests need a token
+- SQL injection — Prisma already prevents this, but understand why parameterized queries matter
+- Helmet.js — set security headers (Content-Security-Policy, X-Frame-Options, etc.)
+- Rate limiting — prevent brute force attacks on login
+- Input validation — never trust the client, validate on the server
+- HTTPS — always, everywhere
+- Performance: Next.js Image component, lazy loading, bundle analysis
+- Caching: CDN for static assets, Redis for API responses
+
+**Tasks:**
+Week 1:
+🔴 Add Helmet.js to NestJS — set secure HTTP headers.
+🔴 Add rate limiting — max 5 login attempts per minute per IP.
+🔴 Add input sanitization — strip HTML tags from all user inputs.
+🔴 Enable HTTPS on Railway.
+
+Week 2:
+🔴 Optimize all images with Next.js `<Image>` component.
+🔴 Run bundle analyzer — find and fix large dependencies.
+🔴 Add loading states and Suspense boundaries for all pages.
+🟡 Set up Redis caching for frequently accessed API endpoints.
+🟢 Add Content Security Policy header.
+
+---
+
+### PHASE 13 — `13-ADVANCED-DEVOPS.md`
+**Duration:** 2 weeks
+**Goal:** Real-time features work. The app runs in Docker. CI/CD pipeline automates everything. Errors are tracked in production.
+
+**What to teach inline:**
+- WebSockets vs HTTP — HTTP is "ask and receive," WebSockets are "push updates when something changes"
+- Socket.io — the go-to library for real-time features
+- Real-time notifications: when someone books an appointment, the doctor gets a notification
+- File uploads with cloud storage (uploading profile pictures, medical reports)
+- Docker — why containerization matters ("it works on my machine" problem)
+- Docker Compose — run all services with one command
+- GitHub Actions — automate testing, building, and deployment
+- Sentry — catch and report errors in production
+- Production debugging — logs, metrics, alerts
+- Rollback strategies — how to undo a bad deployment
+
+**Tasks:**
+Week 1:
+🔴 Add real-time notifications with Socket.io — doctor gets notified when a patient books.
+🔴 Add file upload for patient profile pictures — store on Cloudinary (free tier).
+🔴 Create a Dockerfile for both frontend and backend.
+🔴 Create Docker Compose file to run everything together.
+
+Week 2:
+🔴 Set up GitHub Actions CI/CD — test → build → deploy.
+🔴 Add Sentry to both frontend and backend — catch errors in production.
+🔴 Add a health check endpoint and set up uptime monitoring.
+🟡 Add a Rollback.md document describing how to revert a deployment.
+🟢 Add automated database backup to the CI/CD pipeline.
 
 ---
 

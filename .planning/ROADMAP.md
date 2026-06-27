@@ -36,19 +36,27 @@ rebuilt in React in Phase 6, connected to a backend in Phase 7, live in Phase 9.
 | 7 | 07-NODEJS-NESTJS.md | 4 weeks | Real backend API |
 | 8 | 08-POSTGRESQL-PRISMA.md | 3 weeks | Real database |
 | 9 | 09-FULLSTACK-PROJECT.md | 3 weeks | Deploy it. It's live. |
+| 10 | 10-AUTHENTICATION.md | 3 weeks | Login, signup, roles |
+| 11 | 11-TESTING.md | 3 weeks | Tests for everything |
+| 12 | 12-SECURITY-PRODUCTION.md | 2 weeks | Security hardening, perf |
+| 13 | 13-ADVANCED-DEVOPS.md | 2 weeks | WebSockets, Docker, CI/CD |
 
-**Total: 32 weeks. 8 months.**
+**Total: 42 weeks. ~10 months.**
 
 ## Status
 | Phase | File | Status |
 |-------|------|--------|
-| 0 | 00-SETUP-GIT-GITHUB.md | ⬜ Not Created |
-| 1 | 01-HTML.md | ⬜ Not Created |
-| 2 | 02-CSS-TAILWIND.md | ⬜ Not Created |
-| 3 | 03-JAVASCRIPT.md | ⬜ Not Created |
-| 4 | 04-TYPESCRIPT.md | ⬜ Not Created |
-| 5 | 05-PYTHON.md | ⬜ Not Created |
-| 6 | 06-REACT-NEXTJS.md | ⬜ Not Created |
-| 7 | 07-NODEJS-NESTJS.md | ⬜ Not Created |
-| 8 | 08-POSTGRESQL-PRISMA.md | ⬜ Not Created |
-| 9 | 09-FULLSTACK-PROJECT.md | ⬜ Not Created |
+| 0 | 00-SETUP-GIT-GITHUB.md | ✅ Created |
+| 1 | 01-HTML.md | ✅ Created |
+| 2 | 02-CSS-TAILWIND.md | ✅ Created |
+| 3 | 03-JAVASCRIPT.md | ✅ Created |
+| 4 | 04-TYPESCRIPT.md | ✅ Created |
+| 5 | 05-PYTHON.md | ✅ Created |
+| 6 | 06-REACT-NEXTJS.md | ✅ Created |
+| 7 | 07-NODEJS-NESTJS.md | ✅ Created |
+| 8 | 08-POSTGRESQL-PRISMA.md | ✅ Created |
+| 9 | 09-FULLSTACK-PROJECT.md | ✅ Created |
+| 10 | 10-AUTHENTICATION.md | ✅ Created |
+| 11 | 11-TESTING.md | ✅ Created |
+| 12 | 12-SECURITY-PRODUCTION.md | ✅ Created |
+| 13 | 13-ADVANCED-DEVOPS.md | ✅ Created |
